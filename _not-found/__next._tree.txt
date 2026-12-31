@@ -1,4 +1,4 @@
-:HL["/white-apple-preview/_next/static/chunks/2gdasts3uviey.css","style"]
+:HL["/white-apple-preview/_next/static/chunks/1cb3aqfwaf7i3.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"GqYuUGAgsK9tZkzXjeZaS","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"4yAlt9HTmIQ9nZI5Ujyyi","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

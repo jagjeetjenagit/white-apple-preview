@@ -1,0 +1,5 @@
+:HL["/white-apple-preview/_next/static/chunks/41zh8hqc3wkrj.css","style"]
+:HL["/white-apple-preview/_next/static/media/instrument_sans-s.p.3h2wr6o8p949u.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"news","h":96,"c":"$Q2"}]]
+0:{"b":"4JSiyOjERB5ygNS-K-w_C","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

@@ -1,5 +1,4 @@
-:HL["/white-apple-preview/_next/static/chunks/1cb3aqfwaf7i3.css","style"]
+:HL["/white-apple-preview/_next/static/chunks/25whe6cs5zwv2.css","style"]
 :HL["/white-apple-preview/_next/static/media/instrument_sans-s.p.3h2wr6o8p949u.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/white-apple-preview/assets/scene/hall.webp","image"]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"4yAlt9HTmIQ9nZI5Ujyyi","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"xs21Q9L5kN3409I2Z05gy","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
